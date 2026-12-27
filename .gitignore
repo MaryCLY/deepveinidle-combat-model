@@ -1,0 +1,11 @@
+node_modules/
+.test-artifacts/
+vendor/
+coverage/
+*.tgz
+*.log
+generated-game*.js
+generated-game*.mjs
+combat-rules*.mjs
+game-original*.js
+.env*

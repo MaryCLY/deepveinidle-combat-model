@@ -1,0 +1,32 @@
+{
+  "name": "@dvi-lab/combat-model",
+  "version": "0.1.0",
+  "description": "Static combat estimates from final character attributes and compiled Deep Vein Idle rules",
+  "type": "module",
+  "packageManager": "pnpm@10.34.9",
+  "exports": {
+    ".": "./src/index.js",
+    "./game-file": "./src/game-file.js"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MaryCLY/deepveinidle-combat-model.git"
+  },
+  "scripts": {
+    "test": "node --test tests/attack.test.mjs tests/game-file.test.mjs tests/model.test.mjs tests/package.test.mjs tests/rewards.test.mjs tests/routes.test.mjs tests/supply.test.mjs"
+  },
+  "dependencies": {
+    "acorn": "8.15.0",
+    "eslint-scope": "8.4.0"
+  }
+}
